@@ -1,0 +1,19 @@
+#include <stdio.h>
+int main() {
+    double pi = 3.141592653589793;
+    double large_number = 123456789.1234;
+    char pi_str[100];
+    char large_str[100];
+    printf("Original Double Value: %.15lf\n\n", pi);
+    sprintf(pi_str, "%.8f", pi);
+      printf("1. Double to String (8 Decimals): \"%s\"\n", pi_str);
+    sprintf(large_str, "%e", large_number);
+      printf("2. Double to String (Scientific):  \"%s\"\n", large_str);
+    sprintf(pi_str, "%.10g", pi);
+       printf("3. Double to String (General):     \"%s\"\n", pi_str);
+    int precision = 15;
+    sprintf(large_str, "%.*f", precision, large_number);
+       printf("4. Double to String (Full Precision): \"%s\"\n", large_str);
+
+    return 0;
+}
